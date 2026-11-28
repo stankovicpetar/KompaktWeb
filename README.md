@@ -57,12 +57,26 @@ External resources: Google Fonts, Google Analytics and Cloudflare Turnstile. Sys
 Run `node scripts/verify-seo.mjs` to check local canonical metadata, reciprocal hreflang, structured data, sitemap coverage, robots.txt and internal links/assets. Historical checks covered translation coverage, 18 unique SEO titles/descriptions and simulated browser APIs for device hints, reduced motion, animation performance, navigation and multilingual form handling. For the November 9 audit, see the linked report for actual live HTTP observations and verification limits. Verify real contact delivery through Cloudflare Turnstile, Notion and Telegram after deployment.
 
 ## Limited launch offer
-The offer is 160 EUR reduced to 80 EUR for a five-page site, with 9 places
+The offer is 160 EUR reduced to 80 EUR for a five-page site, with 3 places
 remaining. The launch banner and contact-form option are on all three
 homepages. The entry dialog also appears on service and project pages, once
 per browser tab session. It supports keyboard dismissal and focus return.
 The place count is a manually maintained value, not a live reservation system;
 update the banner and dialog copy in the HTML pages when availability changes.
 Hosting/domain remain excluded. No enquiry automatically reserves a place.
+The offer also has its own page in each language: `/akcija`, `/en/akcija` and
+`/ru/akcija` (shared styles in `akcija.css`), each with a contact form
+preselected to the offer. Every page's navbar has a highlighted offer button
+(`.nav-promo` in `enhancements.css`) and every footer links to the offer page.
+The offer marks the launch of Kompakt Web and lasts while places remain. While it runs, the Kompakt (90 EUR) package is hidden on all three homepages with the `hidden` attribute on its `.plan` card and its form option; remove `hidden` there to show it again.
+Update the place count on the three offer pages (line under the price and the first terms answer)
+together with the banner and dialog.
+
+## Language targeting
+Serbian pages target Serbia. English pages are written for a global audience
+and do not mention Serbia; their structured data has no `areaServed`. Russian
+pages target Russian-speaking entrepreneurs in Serbia and keep `areaServed`
+Serbia. The English social image (`images/social-en.png`, from
+`social-en.svg`) no longer names a city or country.
 Scroll fades and count-up effects respect reduced-motion preferences. Without
 JavaScript, statistics retain their final values and page content stays visible.

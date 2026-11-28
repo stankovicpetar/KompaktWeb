@@ -29,7 +29,7 @@ const pages = new Map(walk(root).filter(file => file.endsWith('.html')).map(file
     ids: new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1])) }];
 }));
 const indexable = new Map([...pages].filter(([, page]) => !page.noindex));
-assert.equal(indexable.size, 24, 'Expected 24 indexable pages');
+assert.equal(indexable.size, 27, 'Expected 27 indexable pages');
 assert.equal(pages.size - indexable.size, 3, 'Thank-you pages must remain noindexed');
 const titleSet = new Set();
 const descriptionSet = new Set();
