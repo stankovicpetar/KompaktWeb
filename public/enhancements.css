@@ -1800,3 +1800,28 @@ html.scroll-reveals [data-page="index.html"] .local-service .wrap.reveal.in>:nth
   .nav-links>li{display:flex;align-items:center}
   .nav-links>li>a,.nav-links>li>.dropdown-trigger{display:inline-flex;align-items:center;line-height:1.65;padding-top:4px;padding-bottom:4px}
 }
+
+/* -------- navbar: highlighted offer button (links to /akcija) -------- */
+.nav-promo{position:relative;display:inline-flex;align-items:center;gap:8px;flex-shrink:0;min-height:40px;padding:5px 14px 5px 5px;margin-left:auto;
+  border-radius:999px;background:var(--signal);color:var(--ink);font:600 13px/1 var(--body);white-space:nowrap;
+  box-shadow:0 8px 22px -12px rgba(2,14,12,.75);
+  transition:background-color 180ms ease,box-shadow 180ms ease,transform 180ms cubic-bezier(.22,1,.36,1)}
+.nav-promo-tag{display:inline-grid;place-items:center;height:30px;padding:0 9px;border-radius:999px;background:var(--ink);color:var(--signal);font:500 11px/1 var(--mono);letter-spacing:.02em}
+.nav-promo-label b{font-weight:700}
+.nav-promo+.nav-cta{margin-left:10px}
+.nav-promo~.language-switch.flags{margin-left:10px}
+.nav-promo:focus-visible{outline:2px solid var(--paper);outline-offset:3px}
+.nav-promo[aria-current=page]{box-shadow:0 0 0 2px var(--ink),0 0 0 3px var(--signal);pointer-events:none;cursor:default}
+@media (hover:hover) and (pointer:fine){.nav-promo:hover{background:#22f0ba;transform:translateY(-1px);box-shadow:0 12px 26px -12px rgba(2,14,12,.85)}}
+.nav-promo:active{transform:scale(.97)}
+@media(max-width:1100px){.nav-promo{margin-left:auto}}
+@media(max-width:600px){.nav-promo{min-height:36px;padding:4px 11px 4px 4px;gap:6px;font-size:12px}.nav-promo-tag{height:28px;padding:0 7px;font-size:10px}.nav-promo~.language-switch.flags{margin-left:6px}}
+@media(max-width:480px){.nav-promo-tag{display:none}.nav-promo{padding:4px 12px}.nav:has(.nav-promo) .logo .sub{display:none}}
+@media(max-width:360px){.nav:has(.nav-promo){gap:6px}.nav-promo-label .np-word{display:none}.nav-promo~.language-switch.flags{margin-left:4px}.nav:has(.nav-promo) .flags a{width:26px}}
+@media(prefers-reduced-motion:reduce){.nav-promo,.nav-promo:hover,.nav-promo:active{transform:none}}
+@media(forced-colors:active){.nav-promo{border:2px solid ButtonText}}
+
+/* While the 80 € offer runs, the Kompakt (90 €) plan carries [hidden]; the grid closes up to three columns. */
+.plans>.plan[hidden]{display:none!important}
+@media(min-width:981px){.plans:has(>.plan[hidden]){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:721px) and (max-width:980px){.plans:has(>.plan[hidden])>.plan:last-child{grid-column:1/-1}}

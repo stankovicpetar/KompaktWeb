@@ -127,6 +127,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/usluge/usluge-web-hosting"/>
   </url>
   <url>
+    <loc>https://kompaktweb.rs/akcija</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://kompaktweb.rs/akcija"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kompaktweb.rs/en/akcija"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kompaktweb.rs/ru/akcija"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/akcija"/>
+  </url>
+  <url>
+    <loc>https://kompaktweb.rs/en/akcija</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://kompaktweb.rs/akcija"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kompaktweb.rs/en/akcija"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kompaktweb.rs/ru/akcija"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/akcija"/>
+  </url>
+  <url>
+    <loc>https://kompaktweb.rs/ru/akcija</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://kompaktweb.rs/akcija"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kompaktweb.rs/en/akcija"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kompaktweb.rs/ru/akcija"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/akcija"/>
+  </url>
+  <url>
     <loc>https://kompaktweb.rs/kako-radimo</loc>
     <xhtml:link rel="alternate" hreflang="sr" href="https://kompaktweb.rs/kako-radimo"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kompaktweb.rs/en/kako-radimo"/>
