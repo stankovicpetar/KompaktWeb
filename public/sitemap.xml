@@ -126,4 +126,46 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://kompaktweb.rs/ru/usluge/usluge-web-hosting"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/usluge/usluge-web-hosting"/>
   </url>
+  <url>
+    <loc>https://kompaktweb.rs/kako-radimo</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://kompaktweb.rs/kako-radimo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kompaktweb.rs/en/kako-radimo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kompaktweb.rs/ru/kako-radimo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/kako-radimo"/>
+  </url>
+  <url>
+    <loc>https://kompaktweb.rs/en/kako-radimo</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://kompaktweb.rs/kako-radimo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kompaktweb.rs/en/kako-radimo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kompaktweb.rs/ru/kako-radimo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/kako-radimo"/>
+  </url>
+  <url>
+    <loc>https://kompaktweb.rs/ru/kako-radimo</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://kompaktweb.rs/kako-radimo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kompaktweb.rs/en/kako-radimo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kompaktweb.rs/ru/kako-radimo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/kako-radimo"/>
+  </url>
+  <url>
+    <loc>https://kompaktweb.rs/cesta-pitanja</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://kompaktweb.rs/cesta-pitanja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kompaktweb.rs/en/cesta-pitanja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kompaktweb.rs/ru/cesta-pitanja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/cesta-pitanja"/>
+  </url>
+  <url>
+    <loc>https://kompaktweb.rs/en/cesta-pitanja</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://kompaktweb.rs/cesta-pitanja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kompaktweb.rs/en/cesta-pitanja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kompaktweb.rs/ru/cesta-pitanja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/cesta-pitanja"/>
+  </url>
+  <url>
+    <loc>https://kompaktweb.rs/ru/cesta-pitanja</loc>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://kompaktweb.rs/cesta-pitanja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kompaktweb.rs/en/cesta-pitanja"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://kompaktweb.rs/ru/cesta-pitanja"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kompaktweb.rs/cesta-pitanja"/>
+  </url>
 </urlset>
